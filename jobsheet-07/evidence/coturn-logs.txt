@@ -1,0 +1,105 @@
+coturn-1  | 2026-12-29T06:10:01.845+0000 WARNING Bad configuration format: no-loopback-peers
+coturn-1  | 2026-12-29T06:10:01.847+0000 INFO log file opened: /var/tmp/turn_1_2026-12-29.log
+coturn-1  | 2026-12-29T06:10:01.847+0000 WARNING Bad configuration format: no-loopback-peers
+coturn-1  | 2026-12-29T06:10:01.847+0000 INFO System cpu num is 16
+coturn-1  | 2026-12-29T06:10:01.847+0000 INFO System enable num is 16
+coturn-1  | 2026-12-29T06:10:01.847+0000 INFO Configured cpu num is 16
+coturn-1  | 2026-12-29T06:10:01.848+0000 WARNING Bad configuration format: no-loopback-peers
+coturn-1  | 2026-12-29T06:10:01.848+0000 INFO Coturn Version Coturn-4.19.2 'Gorst'
+coturn-1  | 2026-12-29T06:10:01.848+0000 INFO Max number of open files/sockets allowed for this process: 1048576
+coturn-1  | 2026-12-29T06:10:01.848+0000 INFO Due to the open files/sockets limitation, max supported number of TURN Sessions possible is: 524000 (approximately)
+coturn-1  | 2026-12-29T06:10:01.848+0000 INFO ==== Show him the instruments, Practical Frost: ====
+coturn-1  | 2026-12-29T06:10:01.848+0000 INFO OpenSSL compile-time version: OpenSSL 3.5.7 9 Jun 2026 (0x30500070)
+coturn-1  | 2026-12-29T06:10:01.848+0000 INFO TLS 1.2 supported
+coturn-1  | 2026-12-29T06:10:01.848+0000 INFO TLS 1.3 supported
+coturn-1  | 2026-12-29T06:10:01.848+0000 INFO DTLS 1.2 supported
+coturn-1  | 2026-12-29T06:10:01.848+0000 INFO TURN/STUN ALPN supported
+coturn-1  | 2026-12-29T06:10:01.848+0000 INFO Third-party authorization (oAuth) supported
+coturn-1  | 2026-12-29T06:10:01.848+0000 INFO GCM (AEAD) supported
+coturn-1  | 2026-12-29T06:10:01.848+0000 INFO SQLite supported, default database location is /var/lib/coturn/turndb
+coturn-1  | 2026-12-29T06:10:01.848+0000 INFO Redis supported
+coturn-1  | 2026-12-29T06:10:01.848+0000 INFO PostgreSQL supported
+coturn-1  | 2026-12-29T06:10:01.848+0000 INFO MySQL supported
+coturn-1  | 2026-12-29T06:10:01.848+0000 INFO MongoDB supported
+coturn-1  | 2026-12-29T06:10:01.848+0000 INFO Net Engine: UDP thread per CPU core
+coturn-1  | 2026-12-29T06:10:01.848+0000 INFO Domain name: localdomain
+coturn-1  | 2026-12-29T06:10:01.848+0000 INFO Default realm: localhost
+coturn-1  | 2026-12-29T06:10:01.848+0000 WARNING cannot find certificate file: turn_server_cert.pem (1)
+coturn-1  | 2026-12-29T06:10:01.848+0000 WARNING cannot start TLS and DTLS listeners because certificate file is not set properly
+coturn-1  | 2026-12-29T06:10:01.849+0000 WARNING cannot find private key file: turn_server_pkey.pem (1)
+coturn-1  | 2026-12-29T06:10:01.849+0000 WARNING cannot start TLS and DTLS listeners because private key file is not set properly
+coturn-1  | 2026-12-29T06:10:01.849+0000 WARNING Certificate file not found or not readable: //turn_server_cert.pem
+coturn-1  | 2026-12-29T06:10:01.849+0000 WARNING Private key file not found or not readable: //turn_server_pkey.pem
+coturn-1  | 2026-12-29T06:10:01.849+0000 WARNING NO EXPLICIT LISTENER ADDRESS(ES) ARE CONFIGURED
+coturn-1  | 2026-12-29T06:10:01.849+0000 INFO ===========Discovering listener addresses: =========
+coturn-1  | 2026-12-29T06:10:01.849+0000 INFO Listener address to use: 127.0.0.1
+coturn-1  | 2026-12-29T06:10:01.849+0000 INFO Listener address to use: 10.255.255.254
+coturn-1  | 2026-12-29T06:10:01.849+0000 INFO Listener address to use: 172.26.46.49
+coturn-1  | 2026-12-29T06:10:01.849+0000 INFO Listener address to use: 172.17.0.1
+coturn-1  | 2026-12-29T06:10:01.849+0000 INFO Listener address to use: ::1
+coturn-1  | 2026-12-29T06:10:01.849+0000 INFO =====================================================
+coturn-1  | 2026-12-29T06:10:01.849+0000 INFO Total: 2 'real' addresses discovered
+coturn-1  | 2026-12-29T06:10:01.849+0000 INFO =====================================================
+coturn-1  | 2026-12-29T06:10:01.849+0000 WARNING NO EXPLICIT RELAY ADDRESS(ES) ARE CONFIGURED
+coturn-1  | 2026-12-29T06:10:01.849+0000 INFO ===========Discovering relay addresses: =============
+coturn-1  | 2026-12-29T06:10:01.849+0000 INFO Relay address to use: 172.26.46.49
+coturn-1  | 2026-12-29T06:10:01.849+0000 INFO Relay address to use: 172.17.0.1
+coturn-1  | 2026-12-29T06:10:01.849+0000 INFO Relay address to use: ::1
+coturn-1  | 2026-12-29T06:10:01.849+0000 INFO =====================================================
+coturn-1  | 2026-12-29T06:10:01.849+0000 INFO Total: 3 relay addresses discovered
+coturn-1  | 2026-12-29T06:10:01.849+0000 INFO =====================================================
+coturn-1  | 2026-12-29T06:10:01.849+0000 WARNING Cannot create pid file: /var/run/turnserver.pid
+coturn-1  | 2026-12-29T06:10:01.849+0000 INFO pid file created: /var/tmp/turnserver.pid
+coturn-1  | 2026-12-29T06:10:01.850+0000 INFO IO method: epoll (with changelist)
+coturn-1  | 2026-12-29T06:10:01.850+0000 INFO RFC5780 disabled! /NAT behavior discovery/
+coturn-1  | 2026-12-29T06:10:01.850+0000 INFO Wait for relay ports initialization...
+coturn-1  | 2026-12-29T06:10:01.850+0000 INFO   relay 172.26.46.49 initialization...
+coturn-1  | 2026-12-29T06:10:01.852+0000 INFO   relay 172.26.46.49 initialization done
+coturn-1  | 2026-12-29T06:10:01.852+0000 INFO   relay 172.17.0.1 initialization...
+coturn-1  | 2026-12-29T06:10:01.853+0000 INFO   relay 172.17.0.1 initialization done
+coturn-1  | 2026-12-29T06:10:01.853+0000 INFO   relay ::1 initialization...
+coturn-1  | 2026-12-29T06:10:01.855+0000 INFO   relay ::1 initialization done
+coturn-1  | 2026-12-29T06:10:01.855+0000 INFO Relay ports initialization done
+coturn-1  | 2026-12-29T06:10:01.856+0000 INFO IPv4. TCP listener opened on : 127.0.0.1:3478
+coturn-1  | 2026-12-29T06:10:01.856+0000 INFO IPv4. TCP listener opened on : 127.0.0.1:3478
+coturn-1  | 2026-12-29T06:10:01.856+0000 INFO IPv4. TCP listener opened on : 127.0.0.1:3478
+coturn-1  | 2026-12-29T06:10:01.856+0000 INFO IPv4. TCP listener opened on : 10.255.255.254:3478
+coturn-1  | 2026-12-29T06:10:01.856+0000 INFO IPv4. TCP listener opened on : 10.255.255.254:3478
+coturn-1  | 2026-12-29T06:10:01.856+0000 INFO IPv4. TCP listener opened on : 10.255.255.254:3478
+coturn-1  | 2026-12-29T06:10:01.856+0000 INFO IPv4. TCP listener opened on : 172.26.46.49:3478
+coturn-1  | 2026-12-29T06:10:01.856+0000 INFO IPv4. TCP listener opened on : 172.26.46.49:3478
+coturn-1  | 2026-12-29T06:10:01.856+0000 INFO IPv4. TCP listener opened on : 172.26.46.49:3478
+coturn-1  | 2026-12-29T06:10:01.857+0000 INFO IPv4. TCP listener opened on : 172.17.0.1:3478
+coturn-1  | 2026-12-29T06:10:01.857+0000 INFO IPv4. TCP listener opened on : 172.17.0.1:3478
+coturn-1  | 2026-12-29T06:10:01.857+0000 INFO IPv4. TCP listener opened on : 127.0.0.1:3478
+coturn-1  | 2026-12-29T06:10:01.857+0000 INFO IPv4. TCP listener opened on : 127.0.0.1:3478
+coturn-1  | 2026-12-29T06:10:01.858+0000 INFO IPv4. TCP listener opened on : 10.255.255.254:3478
+coturn-1  | 2026-12-29T06:10:01.858+0000 INFO IPv4. TCP listener opened on : 172.26.46.49:3478
+coturn-1  | 2026-12-29T06:10:01.858+0000 INFO IPv4. TCP listener opened on : 10.255.255.254:3478
+coturn-1  | 2026-12-29T06:10:01.858+0000 INFO IPv4. TCP listener opened on : 127.0.0.1:3478
+coturn-1  | 2026-12-29T06:10:01.858+0000 INFO IPv4. TCP listener opened on : 172.17.0.1:3478
+coturn-1  | 2026-12-29T06:10:01.858+0000 INFO IPv4. TCP listener opened on : 172.26.46.49:3478
+coturn-1  | 2026-12-29T06:10:01.858+0000 INFO IPv6. TCP listener opened on : ::1:3478
+coturn-1  | 2026-12-29T06:10:01.858+0000 INFO IPv4. TCP listener opened on : 10.255.255.254:3478
+coturn-1  | 2026-12-29T06:10:01.858+0000 INFO IPv4. TCP listener opened on : 172.26.46.49:3478
+coturn-1  | 2026-12-29T06:10:01.858+0000 INFO IPv4. TCP listener opened on : 172.17.0.1:3478
+coturn-1  | 2026-12-29T06:10:01.858+0000 INFO IPv6. TCP listener opened on : ::1:3478
+coturn-1  | 2026-12-29T06:10:01.858+0000 INFO IPv4. TCP listener opened on : 127.0.0.1:3478
+coturn-1  | 2026-12-29T06:10:01.858+0000 INFO IPv4. TCP listener opened on : 127.0.0.1:3478
+coturn-1  | 2026-12-29T06:10:01.858+0000 INFO IPv4. TCP listener opened on : 172.17.0.1:3478
+coturn-1  | 2026-12-29T06:10:01.858+0000 INFO IPv6. TCP listener opened on : ::1:3478
+coturn-1  | 2026-12-29T06:10:01.858+0000 INFO IPv4. TCP listener opened on : 10.255.255.254:3478
+coturn-1  | 2026-12-29T06:10:01.859+0000 INFO IPv4. TCP listener opened on : 172.26.46.49:3478
+coturn-1  | 2026-12-29T06:10:01.859+0000 INFO IPv4. TCP listener opened on : 127.0.0.1:3478
+coturn-1  | 2026-12-29T06:10:01.859+0000 INFO IPv4. TCP listener opened on : 172.17.0.1:3478
+coturn-1  | 2026-12-29T06:10:01.859+0000 INFO IPv6. TCP listener opened on : ::1:3478
+coturn-1  | 2026-12-29T06:10:01.859+0000 INFO IPv4. TCP listener opened on : 10.255.255.254:3478
+coturn-1  | 2026-12-29T06:10:01.859+0000 INFO IPv4. TCP listener opened on : 127.0.0.1:3478
+coturn-1  | 2026-12-29T06:10:01.859+0000 INFO IPv4. TCP listener opened on : 127.0.0.1:3478
+coturn-1  | 2026-12-29T06:10:01.859+0000 INFO IPv6. TCP listener opened on : ::1:3478
+coturn-1  | 2026-12-29T06:10:01.859+0000 INFO IPv4. TCP listener opened on : 127.0.0.1:3478
+coturn-1  | 2026-12-29T06:10:01.859+0000 INFO Total relay threads: 16
+coturn-1  | 2026-12-29T06:10:01.859+0000 INFO IPv4. TCP listener opened on : 172.26.46.49:3478
+coturn-1  | 2026-12-29T06:10:01.859+0000 INFO IPv6. TCP listener opened on : ::1:3478
+coturn-1  | 2026-12-29T06:10:01.859+0000 INFO IPv4. TCP listener opened on : 10.255.255.254:3478
+coturn-1  | 2026-12-29T06:10:01.859+0000 INFO IPv4. TCP listener opened on : 172.17.0.1:3478

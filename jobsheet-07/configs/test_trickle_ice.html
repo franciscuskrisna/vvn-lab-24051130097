@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Uji Trickle ICE & NAT Traversal (STUN / TURN) - Jobsheet 07</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0f172a; color: #f8fafc; padding: 30px; }
+        .container { max-width: 900px; margin: 0 auto; background: #1e293b; padding: 25px; border-radius: 12px; border: 1px solid #334155; }
+        h1 { color: #38bdf8; margin-top: 0; }
+        label { display: block; margin-top: 12px; font-weight: bold; color: #94a3b8; }
+        input { width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #475569; background: #0f172a; color: #fff; box-sizing: border-box; }
+        button { margin-top: 20px; padding: 12px 24px; background: #0284c7; color: #fff; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; }
+        button:hover { background: #0369a1; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #334155; padding: 10px; text-align: left; font-size: 14px; }
+        th { background: #0f172a; color: #38bdf8; }
+        .badge { padding: 4px 8px; border-radius: 4px; font-weight: bold; font-size: 12px; }
+        .host { background: #1e3a8a; color: #93c5fd; }
+        .srflx { background: #065f46; color: #6ee7b7; }
+        .relay { background: #831843; color: #f472b6; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Uji Mandiri ICE Candidate Gathering (STUN & TURN)</h1>
+        <p>Praktikum Voice and Video Network 2026 - Analisis Jalur Penembusan NAT (RFC 5389 & RFC 5766)</p>
+        
+        <label>STUN / TURN Server URI:</label>
+        <input type="text" id="iceServer" value="stun:stun.l.google.com:19302">
+        
+        <label>TURN Username (jika menguji relay TURN):</label>
+        <input type="text" id="iceUser" value="vvnuser">
+        
+        <label>TURN Password:</label>
+        <input type="password" id="icePass" value="vvnpassword">
+        
+        <button onclick="startGathering()">Mulai Kumpulkan Kandidat (Gather Candidates)</button>
+        
+        <table id="resultTable">
+            <thead>
+                <tr>
+                    <th>Waktu (ms)</th>
+                    <th>Tipe Kandidat</th>
+                    <th>Protokol</th>
+                    <th>Alamat IP</th>
+                    <th>Port</th>
+                    <th>Prioritas</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <script>
+        let pc = null;
+        let startTime = 0;
+
+        function startGathering() {
+            const serverUri = document.getElementById('iceServer').value.trim();
+            const username = document.getElementById('iceUser').value.trim();
+            const credential = document.getElementById('icePass').value.trim();
+            const tbody = document.querySelector('#resultTable tbody');
+            tbody.innerHTML = '';
+            
+            const iceServers = [];
+            if (serverUri.startsWith('turn:')) {
+                iceServers.push({ urls: serverUri, username: username, credential: credential });
+            } else if (serverUri) {
+                iceServers.push({ urls: serverUri });
+            }
+            
+            if (pc) pc.close();
+            pc = new RTCPeerConnection({ iceServers: iceServers, iceCandidatePoolSize: 0 });
+            startTime = performance.now();
+            
+            pc.onicecandidate = (event) => {
+                if (event.candidate) {
+                    const c = event.candidate;
+                    const elapsed = Math.round(performance.now() - startTime);
+                    const row = document.createElement('tr');
+                    
+                    let badgeClass = 'host';
+                    if (c.type === 'srflx') badgeClass = 'srflx';
+                    if (c.type === 'relay') badgeClass = 'relay';
+                    
+                    row.innerHTML = `
+                        <td>${elapsed} ms</td>
+                        <td><span class="badge ${badgeClass}">${c.type.toUpperCase()}</span></td>
+                        <td>${c.protocol.toUpperCase()}</td>
+                        <td><code>${c.address || c.ip}</code></td>
+                        <td>${c.port}</td>
+                        <td>${c.priority}</td>
+                    `;
+                    tbody.appendChild(row);
+                } else {
+                    const row = document.createElement('tr');
+                    row.innerHTML = `<td colspan="6" style="text-align:center; color:#22c55e; font-weight:bold;">[SELESAI] Pengumpulan kandidat ICE tuntas (End-of-Candidates).</td>`;
+                    tbody.appendChild(row);
+                }
+            };
+            
+            // Trigger gathering dengan data channel palsu
+            pc.createDataChannel('vvn-test');
+            pc.createOffer().then(offer => pc.setLocalDescription(offer));
+        }
+    </script>
+</body>
+</html>
