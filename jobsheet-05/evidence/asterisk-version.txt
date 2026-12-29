@@ -1,0 +1,1 @@
+Asterisk 24.0.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2026-12-25 10:07:55 UTC

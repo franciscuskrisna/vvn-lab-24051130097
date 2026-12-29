@@ -1,0 +1,18 @@
+[ Context 'vvn-lab' created by 'pbx_config' ]
+  '6001' =>         1. NoOp(Panggilan ke Ekstensi 6001)           [extensions.conf:12]
+                    2. Dial(PJSIP/6001,25)                        [extensions.conf:13]
+                    3. Hangup()                                   [extensions.conf:14]
+  '6002' =>         1. NoOp(Panggilan ke Ekstensi 6002)           [extensions.conf:16]
+                    2. Dial(PJSIP/6002,25)                        [extensions.conf:17]
+                    3. Hangup()                                   [extensions.conf:18]
+  '7000' =>         1. NoOp(Layanan Echo Test Mahasiswa VVN)      [extensions.conf:22]
+                    2. Answer()                                   [extensions.conf:23]
+                    3. Playback(demo-echotest)                    [extensions.conf:24]
+                    4. Echo()                                     [extensions.conf:25]
+                    5. Playback(demo-echodone)                    [extensions.conf:26]
+                    6. Hangup()                                   [extensions.conf:27]
+  '8000' =>         1. Answer()                                   [extensions.conf:30]
+                    2. Playback(demo-congrats)                    [extensions.conf:31]
+                    3. Hangup()                                   [extensions.conf:32]
+
+-= 4 extensions (15 priorities) in 1 context. =-

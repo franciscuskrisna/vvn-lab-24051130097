@@ -1,0 +1,24 @@
+
+ Endpoint:  <Endpoint/CID.....................................>  <State.....>  <Channels.>
+    I/OAuth:  <AuthId/UserName...........................................................>
+        Aor:  <Aor............................................>  <MaxContact>
+      Contact:  <Aor/ContactUri..........................> <Hash....> <Status> <RTT(ms)..>
+  Transport:  <TransportId........>  <Type>  <cos>  <tos>  <BindAddress..................>
+   Identify:  <Identify/Endpoint.........................................................>
+        Match:  <criteria.........................>
+    Channel:  <ChannelId......................................>  <State.....>  <Time.....>
+        Exten: <DialedExten...........>  CLCID: <ConnectedLineCID.......>
+==========================================================================================
+
+ Endpoint:  6001                                                 Not in use    0 of inf
+     InAuth:  auth6001/6001
+        Aor:  6001                                               2
+      Contact:  6001/sip:6001@192.168.11.116:49236;ob      35de52d31c NonQual        -nan
+
+ Endpoint:  6002                                                 Unavailable   0 of inf
+     InAuth:  auth6002/6002
+        Aor:  6002                                               2
+
+
+Objects found: 2
+

@@ -1,0 +1,13 @@
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), deny (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    172.17.224.0/20           
+5060/udp                   ALLOW IN    172.17.224.0/20           
+10000:10099/udp            ALLOW IN    172.17.224.0/20           
+5060/udp                   ALLOW IN    172.26.32.1               
+10000:10050/udp            ALLOW IN    172.26.32.1               
+

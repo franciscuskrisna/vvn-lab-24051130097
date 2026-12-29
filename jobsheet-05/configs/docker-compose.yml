@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  asterisk:
+    image: andrius/asterisk:latest
+    container_name: vvn-asterisk-server
+    restart: unless-stopped
+    network_mode: "host"
+    volumes:
+      - ./pjsip.conf:/etc/asterisk/pjsip.conf:ro
+      - ./extensions.conf:/etc/asterisk/extensions.conf:ro
+      - ./rtp.conf:/etc/asterisk/rtp.conf:ro
+    environment:
+      - TZ=Asia/Jakarta
