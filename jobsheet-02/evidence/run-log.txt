@@ -1,0 +1,153 @@
+Menjalankan seluruh pipeline otomasi eksperimen Audio Codec (Jobsheet 02)...
+[1/4] Menghasilkan audio sintetis uji...
+=== PENYIAPAN BAHAN UJI AUDIO SINTETIS (JOBSHEET 02) ===
+Folder tujuan: /home/krisna/vvn-lab-24051130097/jobsheet-02-kit/02-audio/media
+
+[*] Membuat: Nada Murni 1 kHz (tone_1khz.wav)...
+[*] Membuat: Sapuan Spektrum Multi-Harmonik (sweep_20hz_20khz.wav)...
+[*] Membuat: Simulasi Suara Vokal/Ucapan (speech_synthetic.wav)...
+
+[V] Semua berkas audio uji sintetis berhasil dibuat di folder media/!
+    - /home/krisna/vvn-lab-24051130097/jobsheet-02-kit/02-audio/media/tone_1khz.wav
+    - /home/krisna/vvn-lab-24051130097/jobsheet-02-kit/02-audio/media/sweep_20hz_20khz.wav
+    - /home/krisna/vvn-lab-24051130097/jobsheet-02-kit/02-audio/media/speech_synthetic.wav
+
+Tip: Mahasiswa juga dapat menambahkan berkas rekaman suara ucapan asli (misal: voice_speech.wav) ke folder media/.
+[2/4] Menjalankan konversi 18 profil codec audio...
+======================================================================
+  EKSPERIMEN CODEC AUDIO & KARAKTERISTIK SUARA (JOBSHEET 02)
+======================================================================
+Berkas Sumber    : media/speech_synthetic.wav
+Direktori Output : /home/krisna/vvn-lab-24051130097/jobsheet-02-kit/02-audio/output
+Jumlah Profil    : 18 variasi encoding
+
+[01/18] Mengonversi -> 01_pcm_8k_mono.wav
+       Profil: PCM Uncompressed 8 kHz Mono (Narrowband)
+       [OK] Selesai (187.6 KB)
+
+[02/18] Mengonversi -> 02_pcm_16k_mono.wav
+       Profil: PCM Uncompressed 16 kHz Mono (Wideband)
+       [OK] Selesai (375.1 KB)
+
+[03/18] Mengonversi -> 03_pcm_44k1_stereo.wav
+       Profil: PCM Uncompressed 44.1 kHz Stereo (CD Audio)
+       [OK] Selesai (2067.3 KB)
+
+[04/18] Mengonversi -> 04_pcm_48k_stereo_reference.wav
+       Profil: PCM Uncompressed 48 kHz Stereo (Studio Master / Baseline)
+       [OK] Selesai (2250.1 KB)
+
+[05/18] Mengonversi -> 05_g711_mulaw_8k_mono.wav
+       Profil: G.711 mu-Law (PCMU / RFC 3551 PT 0) 64 kbps
+       [OK] Selesai (93.8 KB)
+
+[06/18] Mengonversi -> 06_g711_alaw_8k_mono.wav
+       Profil: G.711 a-Law (PCMA / RFC 3551 PT 8) 64 kbps
+       [OK] Selesai (93.8 KB)
+
+[07/18] Mengonversi -> 07_opus_12k_mono.ogg
+       Profil: Opus Speech Narrowband 12 kbps Mono (Cellular/Low-BW)
+       [OK] Selesai (19.6 KB)
+
+[08/18] Mengonversi -> 08_opus_16k_mono.ogg
+       Profil: Opus Speech Wideband 16 kbps Mono (Standard WebRTC)
+       [OK] Selesai (27.8 KB)
+
+[09/18] Mengonversi -> 09_opus_24k_mono.ogg
+       Profil: Opus Speech Superwideband 24 kbps Mono (High-Fidelity)
+       [OK] Selesai (71.1 KB)
+
+[10/18] Mengonversi -> 10_opus_32k_mono.ogg
+       Profil: Opus Speech Fullband 32 kbps Mono (Broadcast Voice)
+       [OK] Selesai (85.2 KB)
+
+[11/18] Mengonversi -> 11_opus_64k_stereo.ogg
+       Profil: Opus Audio Fullband 64 kbps Stereo (Music & Game Audio)
+       [OK] Selesai (153.7 KB)
+
+[12/18] Mengonversi -> 12_opus_128k_stereo.ogg
+       Profil: Opus Audio Transparent 128 kbps Stereo (Archival)
+       [OK] Selesai (237.5 KB)
+
+[13/18] Mengonversi -> 13_aac_32k_mono.m4a
+       Profil: AAC-LC 32 kbps Mono (Low-rate Streaming)
+       [OK] Selesai (50.0 KB)
+
+[14/18] Mengonversi -> 14_aac_64k_mono.m4a
+       Profil: AAC-LC 64 kbps Mono (Standard Streaming Voice)
+       [OK] Selesai (97.4 KB)
+
+[15/18] Mengonversi -> 15_aac_96k_stereo.m4a
+       Profil: AAC-LC 96 kbps Stereo (Webinar / Video LMS)
+       [OK] Selesai (144.3 KB)
+
+[16/18] Mengonversi -> 16_aac_128k_stereo.m4a
+       Profil: AAC-LC 128 kbps Stereo (High-Definition Broadcast)
+       [OK] Selesai (191.0 KB)
+
+[17/18] Mengonversi -> 17_mp3_64k_mono.mp3
+       Profil: MP3 (MPEG-1 Layer 3) 64 kbps Mono
+       [OK] Selesai (94.3 KB)
+
+[18/18] Mengonversi -> 18_mp3_128k_stereo.mp3
+       Profil: MP3 (MPEG-1 Layer 3) 128 kbps Stereo
+       [OK] Selesai (188.6 KB)
+
+----------------------------------------------------------------------
+Eksperimen selesai dalam 3.81 detik.
+Berhasil: 18/18 berkas di /home/krisna/vvn-lab-24051130097/jobsheet-02-kit/02-audio/output
+
+Langkah berikutnya:
+1. Ekstrak metadata: python3 03_extract_metadata.py
+2. Visualisasi spektrum: python3 04_generate_spectrograms.py
+3. Uji dengar buta: python3 05_blind_listening_test.py
+[3/4] Mengekstrak metadata teknis & metrik efisiensi...
+Menganalisis 18 berkas audio menggunakan ffprobe...
+[V] CSV berhasil dibuat: /home/krisna/vvn-lab-24051130097/jobsheet-02-kit/02-audio/output/summary_metadata.csv
+[V] Markdown berhasil dibuat: /home/krisna/vvn-lab-24051130097/jobsheet-02-kit/02-audio/output/summary_metadata.md
+
+--- RINGKASAN METRIK AUDIO ---
+Berkas                           | Codec      | Sample   | Ukuran     | Bitrate    | Rasio
+-------------------------------------------------------------------------------------
+01_pcm_8k_mono.wav               | pcm_s16le  | 8000     | 187.58 KB  | 128.0 kbps | 12.0x
+02_pcm_16k_mono.wav              | pcm_s16le  | 16000    | 375.08 KB  | 256.0 kbps | 6.0x
+03_pcm_44k1_stereo.wav           | pcm_s16le  | 44100    | 2067.26 KB | 1411.2 kbps | 1.09x
+04_pcm_48k_stereo_reference.wav  | pcm_s16le  | 48000    | 2250.08 KB | 1536.0 kbps | 1.0x
+05_g711_mulaw_8k_mono.wav        | pcm_mulaw  | 8000     | 93.84 KB   | 64.0 kbps  | 23.98x
+06_g711_alaw_8k_mono.wav         | pcm_alaw   | 8000     | 93.84 KB   | 64.0 kbps  | 23.98x
+... dan 12 profil lainnya. Lihat file summary_metadata.md untuk tabel lengkap.
+[4/4] Menghasilkan gambar spektrogram & galeri HTML...
+=== PEMBUATAN SPEKTROGRAM FREKUENSI AUDIO (18 berkas) ===
+Folder gambar: /home/krisna/vvn-lab-24051130097/jobsheet-02-kit/02-audio/output/spectrograms
+
+[01/18] Menghasilkan Spektrogram: 01_pcm_8k_mono.wav -> spec_01_pcm_8k_mono.png
+[02/18] Menghasilkan Spektrogram: 02_pcm_16k_mono.wav -> spec_02_pcm_16k_mono.png
+[03/18] Menghasilkan Spektrogram: 03_pcm_44k1_stereo.wav -> spec_03_pcm_44k1_stereo.png
+[04/18] Menghasilkan Spektrogram: 04_pcm_48k_stereo_reference.wav -> spec_04_pcm_48k_stereo_reference.png
+[05/18] Menghasilkan Spektrogram: 05_g711_mulaw_8k_mono.wav -> spec_05_g711_mulaw_8k_mono.png
+[06/18] Menghasilkan Spektrogram: 06_g711_alaw_8k_mono.wav -> spec_06_g711_alaw_8k_mono.png
+[07/18] Menghasilkan Spektrogram: 07_opus_12k_mono.ogg -> spec_07_opus_12k_mono.png
+[08/18] Menghasilkan Spektrogram: 08_opus_16k_mono.ogg -> spec_08_opus_16k_mono.png
+[09/18] Menghasilkan Spektrogram: 09_opus_24k_mono.ogg -> spec_09_opus_24k_mono.png
+[10/18] Menghasilkan Spektrogram: 10_opus_32k_mono.ogg -> spec_10_opus_32k_mono.png
+[11/18] Menghasilkan Spektrogram: 11_opus_64k_stereo.ogg -> spec_11_opus_64k_stereo.png
+[12/18] Menghasilkan Spektrogram: 12_opus_128k_stereo.ogg -> spec_12_opus_128k_stereo.png
+[13/18] Menghasilkan Spektrogram: 13_aac_32k_mono.m4a -> spec_13_aac_32k_mono.png
+[14/18] Menghasilkan Spektrogram: 14_aac_64k_mono.m4a -> spec_14_aac_64k_mono.png
+[15/18] Menghasilkan Spektrogram: 15_aac_96k_stereo.m4a -> spec_15_aac_96k_stereo.png
+[16/18] Menghasilkan Spektrogram: 16_aac_128k_stereo.m4a -> spec_16_aac_128k_stereo.png
+[17/18] Menghasilkan Spektrogram: 17_mp3_64k_mono.mp3 -> spec_17_mp3_64k_mono.png
+[18/18] Menghasilkan Spektrogram: 18_mp3_128k_stereo.mp3 -> spec_18_mp3_128k_stereo.png
+
+[V] Seluruh spektrogram selesai dibuat!
+[V] Buka file galeri visual perbandingan di browser:
+    file:///home/krisna/vvn-lab-24051130097/jobsheet-02-kit/02-audio/output/spectrogram_gallery.html
+
+=== SELURUH ARTEFAK EKSPERIMEN AUDIO SELESAI DIBUAT ===
+Periksa folder output/ untuk:
+- Berkas audio hasil encoding (.wav, .ogg, .m4a, .mp3)
+- Tabel rekapitulasi teknis: output/summary_metadata.csv dan output/summary_metadata.md
+- Galeri spektrogram visual: output/spectrogram_gallery.html
+
+Untuk uji dengar buta (Listening Test 1-5 MOS):
+  python3 05_blind_listening_test.py

@@ -1,0 +1,12 @@
+Responden,Perangkat,Kode_Uji,Berkas_Asli,Skor_MOS
+3,3,Sampel A,06_g711_alaw_8k_mono.wav,3
+3,3,Sampel B,05_g711_mulaw_8k_mono.wav,3
+3,3,Sampel C,07_opus_12k_mono.ogg,4
+3,3,Sampel D,01_pcm_8k_mono.wav,2
+3,3,Sampel E,08_opus_16k_mono.ogg,1
+3,3,Sampel F,04_pcm_48k_stereo_reference.wav,1
+3,3,Sampel G,09_opus_24k_mono.ogg,1
+3,3,Sampel H,16_aac_128k_stereo.m4a,1
+3,3,Sampel I,10_opus_32k_mono.ogg,1
+3,3,Sampel J,14_aac_64k_mono.m4a,1
+3,3,Sampel K,17_mp3_64k_mono.mp3,1

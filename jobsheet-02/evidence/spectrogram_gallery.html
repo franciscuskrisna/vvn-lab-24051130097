@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Galeri Perbandingan Spektrogram Audio - Jobsheet 02</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: #0f172a;
+            color: #f8fafc;
+            padding: 30px;
+            margin: 0;
+        }
+        h1 { text-align: center; color: #38bdf8; margin-bottom: 8px; }
+        p.subtitle { text-align: center; color: #94a3b8; margin-bottom: 40px; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(550px, 1fr));
+            gap: 25px;
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 16px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.3);
+        }
+        .card h3 {
+            margin-top: 0;
+            color: #e2e8f0;
+            font-family: monospace;
+            font-size: 15px;
+            word-break: break-all;
+        }
+        .card img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            background: #000;
+            margin-bottom: 12px;
+        }
+        .card audio {
+            width: 100%;
+            height: 36px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Galeri Perbandingan Spektrogram & Karakteristik Codec Audio</h1>
+    <p class="subtitle">Praktikum Voice and Video Network 2026 - Analisis Batas Frekuensi (Nyquist Cutoff) & Kompresi Psikoakustik</p>
+    <div class="grid">
+        
+            <div class="card">
+                <h3>01_pcm_8k_mono.wav</h3>
+                <img src="spectrograms/spec_01_pcm_8k_mono.png" alt="01_pcm_8k_mono.wav">
+                <audio controls src="01_pcm_8k_mono.wav"></audio>
+            </div>
+            
+            <div class="card">
+                <h3>02_pcm_16k_mono.wav</h3>
+                <img src="spectrograms/spec_02_pcm_16k_mono.png" alt="02_pcm_16k_mono.wav">
+                <audio controls src="02_pcm_16k_mono.wav"></audio>
+            </div>
+            
+            <div class="card">
+                <h3>03_pcm_44k1_stereo.wav</h3>
+                <img src="spectrograms/spec_03_pcm_44k1_stereo.png" alt="03_pcm_44k1_stereo.wav">
+                <audio controls src="03_pcm_44k1_stereo.wav"></audio>
+            </div>
+            
+            <div class="card">
+                <h3>04_pcm_48k_stereo_reference.wav</h3>
+                <img src="spectrograms/spec_04_pcm_48k_stereo_reference.png" alt="04_pcm_48k_stereo_reference.wav">
+                <audio controls src="04_pcm_48k_stereo_reference.wav"></audio>
+            </div>
+            
+            <div class="card">
+                <h3>05_g711_mulaw_8k_mono.wav</h3>
+                <img src="spectrograms/spec_05_g711_mulaw_8k_mono.png" alt="05_g711_mulaw_8k_mono.wav">
+                <audio controls src="05_g711_mulaw_8k_mono.wav"></audio>
+            </div>
+            
+            <div class="card">
+                <h3>06_g711_alaw_8k_mono.wav</h3>
+                <img src="spectrograms/spec_06_g711_alaw_8k_mono.png" alt="06_g711_alaw_8k_mono.wav">
+                <audio controls src="06_g711_alaw_8k_mono.wav"></audio>
+            </div>
+            
+            <div class="card">
+                <h3>07_opus_12k_mono.ogg</h3>
+                <img src="spectrograms/spec_07_opus_12k_mono.png" alt="07_opus_12k_mono.ogg">
+                <audio controls src="07_opus_12k_mono.ogg"></audio>
+            </div>
+            
+            <div class="card">
+                <h3>08_opus_16k_mono.ogg</h3>
+                <img src="spectrograms/spec_08_opus_16k_mono.png" alt="08_opus_16k_mono.ogg">
+                <audio controls src="08_opus_16k_mono.ogg"></audio>
+            </div>
+            
+            <div class="card">
+                <h3>09_opus_24k_mono.ogg</h3>
+                <img src="spectrograms/spec_09_opus_24k_mono.png" alt="09_opus_24k_mono.ogg">
+                <audio controls src="09_opus_24k_mono.ogg"></audio>
+            </div>
+            
+            <div class="card">
+                <h3>10_opus_32k_mono.ogg</h3>
+                <img src="spectrograms/spec_10_opus_32k_mono.png" alt="10_opus_32k_mono.ogg">
+                <audio controls src="10_opus_32k_mono.ogg"></audio>
+            </div>
+            
+            <div class="card">
+                <h3>11_opus_64k_stereo.ogg</h3>
+                <img src="spectrograms/spec_11_opus_64k_stereo.png" alt="11_opus_64k_stereo.ogg">
+                <audio controls src="11_opus_64k_stereo.ogg"></audio>
+            </div>
+            
+            <div class="card">
+                <h3>12_opus_128k_stereo.ogg</h3>
+                <img src="spectrograms/spec_12_opus_128k_stereo.png" alt="12_opus_128k_stereo.ogg">
+                <audio controls src="12_opus_128k_stereo.ogg"></audio>
+            </div>
+            
+            <div class="card">
+                <h3>13_aac_32k_mono.m4a</h3>
+                <img src="spectrograms/spec_13_aac_32k_mono.png" alt="13_aac_32k_mono.m4a">
+                <audio controls src="13_aac_32k_mono.m4a"></audio>
+            </div>
+            
+            <div class="card">
+                <h3>14_aac_64k_mono.m4a</h3>
+                <img src="spectrograms/spec_14_aac_64k_mono.png" alt="14_aac_64k_mono.m4a">
+                <audio controls src="14_aac_64k_mono.m4a"></audio>
+            </div>
+            
+            <div class="card">
+                <h3>15_aac_96k_stereo.m4a</h3>
+                <img src="spectrograms/spec_15_aac_96k_stereo.png" alt="15_aac_96k_stereo.m4a">
+                <audio controls src="15_aac_96k_stereo.m4a"></audio>
+            </div>
+            
+            <div class="card">
+                <h3>16_aac_128k_stereo.m4a</h3>
+                <img src="spectrograms/spec_16_aac_128k_stereo.png" alt="16_aac_128k_stereo.m4a">
+                <audio controls src="16_aac_128k_stereo.m4a"></audio>
+            </div>
+            
+            <div class="card">
+                <h3>17_mp3_64k_mono.mp3</h3>
+                <img src="spectrograms/spec_17_mp3_64k_mono.png" alt="17_mp3_64k_mono.mp3">
+                <audio controls src="17_mp3_64k_mono.mp3"></audio>
+            </div>
+            
+            <div class="card">
+                <h3>18_mp3_128k_stereo.mp3</h3>
+                <img src="spectrograms/spec_18_mp3_128k_stereo.png" alt="18_mp3_128k_stereo.mp3">
+                <audio controls src="18_mp3_128k_stereo.mp3"></audio>
+            </div>
+            
+    </div>
+</body>
+</html>
