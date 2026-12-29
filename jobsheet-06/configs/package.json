@@ -1,0 +1,7 @@
+{
+  "name": "vvn-webrtc-p2p-lab",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^5.1.0", "ws": "^8.18.0"}
+}

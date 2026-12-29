@@ -1,0 +1,5 @@
+
+> vvn-webrtc-p2p-lab@1.0.0 start
+> node server.js
+
+VVN signaling listening on http://0.0.0.0:8080

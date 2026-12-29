@@ -1,0 +1,51 @@
+Caller origin: http://localhost:8080
+Caller process id: 20052
+getDisplayMedia call
+Time: 12:55:43 GMT+0700 (Western Indonesia Time)
+Video constraints: true
+getDisplayMedia result
+Time: 12:55:48 GMT+0700 (Western Indonesia Time)
+Stream id: 468a3868-e8bb-4430-8f76-ee1701a3d553
+Video track: id=61da9d8b-abdf-46b3-9a47-0558804d152f label:window:132510:0
+Caller origin: http://localhost:8080
+Caller process id: 2456
+getUserMedia call
+Time: 12:54:47 GMT+0700 (Western Indonesia Time)
+Audio constraints: true
+Video constraints: true
+getUserMedia result
+Time: 12:54:47 GMT+0700 (Western Indonesia Time)
+Stream id: daa17fb8-e95d-492a-a2ff-68ee065c5f93
+Audio track: id=8c614d46-cbd7-406b-a8a1-ecc76f29e179 label:Microphone Array (Realtek(R) Audio)
+Video track: id=3996e49f-edaa-4588-9208-0b689a254a14 label:USB2.0 HD UVC WebCam (3277:0029)
+Caller origin: http://localhost:8080
+Caller process id: 2456
+getUserMedia call
+Time: 12:52:46 GMT+0700 (Western Indonesia Time)
+Audio constraints: true
+Video constraints: true
+getUserMedia result
+Time: 12:52:49 GMT+0700 (Western Indonesia Time)
+Stream id: 03a95865-7aa6-4a20-a7fb-d2517a78e35d
+Audio track: id=0a826fae-ab8d-48d2-b0fa-6a13b600aa19 label:Microphone Array (Realtek(R) Audio)
+Video track: id=0f51f081-ab2e-49ac-b4b9-0050329d3d62 label:USB2.0 HD UVC WebCam (3277:0029)
+Caller origin: http://localhost:8080
+Caller process id: 20052
+getDisplayMedia call
+Time: 12:51:52 GMT+0700 (Western Indonesia Time)
+Video constraints: true
+Error
+Time: 12:51:55 GMT+0700 (Western Indonesia Time)
+Error: NotAllowedError
+Error message: Permission denied by user
+Caller origin: http://localhost:8080
+Caller process id: 20052
+getUserMedia call
+Time: 12:50:53 GMT+0700 (Western Indonesia Time)
+Audio constraints: true
+Video constraints: true
+getUserMedia result
+Time: 12:50:59 GMT+0700 (Western Indonesia Time)
+Stream id: 894e6266-0cb9-4c0a-93b7-d94ef8ad0c2f
+Audio track: id=e7fefa85-93a9-4e41-8ae3-5e90865e1665 label:Microphone Array (Realtek(R) Audio)
+Video track: id=52e22e36-f9a5-436a-b328-f010767e4d9e label:USB2.0 HD UVC WebCam (3277:0029)
