@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<title>Real RTCStats Collector - Jobsheet 13</title>
+<style>body{font-family:sans-serif;background:#0f172a;color:#f8fafc;padding:24px}video{width:640px;max-width:100%;background:#000}button{padding:10px 16px;margin-right:8px}pre{background:#1e293b;padding:16px;overflow:auto}</style>
+</head><body>
+<h1>Real WebRTC RTCStats Collector</h1>
+<p>Loopback dua RTCPeerConnection, video canvas dan audio oscillator. Data diambil dari getStats(), bukan simulasi.</p>
+<video id="remote" autoplay playsinline muted></video><br>
+<button id="start">Mulai 30 detik</button>
+<button id="stop" disabled>Hentikan & Ekspor CSV</button>
+<pre id="log">siap</pre>
+<script>
+let pc1, pc2, timer, records=[], prevBytes=null, prevTime=null, second=0;
+const log = m => document.getElementById('log').textContent += "\n" + m;
+async function start() {
+  records=[]; prevBytes=null; prevTime=null; second=0;
+  document.getElementById('start').disabled=true;
+  document.getElementById('stop').disabled=false;
+  const canvas=document.createElement('canvas'); canvas.width=640; canvas.height=360;
+  const ctx=canvas.getContext('2d'); let frame=0;
+  setInterval(()=>{ frame++; ctx.fillStyle=`hsl(${frame%360} 80% 50%)`; ctx.fillRect(0,0,640,360);
+    ctx.fillStyle='#fff'; ctx.font='48px sans-serif'; ctx.fillText('frame '+frame,40,190); },33);
+  const stream=canvas.captureStream(30);
+  const audioCtx=new AudioContext(); const osc=audioCtx.createOscillator(); const dest=audioCtx.createMediaStreamDestination();
+  osc.frequency.value=440; osc.connect(dest); osc.start(); stream.addTrack(dest.stream.getAudioTracks()[0]);
+  pc1=new RTCPeerConnection(); pc2=new RTCPeerConnection();
+  pc1.onicecandidate=e=>e.candidate&&pc2.addIceCandidate(e.candidate);
+  pc2.onicecandidate=e=>e.candidate&&pc1.addIceCandidate(e.candidate);
+  pc2.ontrack=e=>document.getElementById('remote').srcObject=e.streams[0];
+  stream.getTracks().forEach(t=>pc1.addTrack(t,stream));
+  await pc1.setLocalDescription(await pc1.createOffer());
+  await pc2.setRemoteDescription(pc1.localDescription);
+  await pc2.setLocalDescription(await pc2.createAnswer());
+  await pc1.setRemoteDescription(pc2.localDescription);
+  log('peer connection loopback dibuat');
+  timer=setInterval(sample,1000);
+}
+async function sample() {
+  second++;
+  const stats=await pc2.getStats(); let inbound=null, pair=null, candidateType='';
+  stats.forEach(s=>{
+    if(s.type==='inbound-rtp'&&s.kind==='video') inbound=s;
+    if(s.type==='candidate-pair'&&(s.selected||s.state==='succeeded')) pair=s;
+  });
+  if(pair&&pair.localCandidateId){ const c=stats.get(pair.localCandidateId); if(c) candidateType=c.candidateType||''; }
+  if(!inbound){ log(second+'s inbound-rtp belum ada'); return; }
+  const now=performance.now();
+  const bitrate=(prevBytes===null)?0:Math.round((inbound.bytesReceived-prevBytes)*8/((now-prevTime)/1000));
+  prevBytes=inbound.bytesReceived; prevTime=now;
+  const rec={timestamp:new Date().toISOString(),peer_id:'pc2-loopback',direction:'inbound',kind:'video',
+    bitrate_bps:bitrate,packets_lost:inbound.packetsLost??0,jitter_s:inbound.jitter??0,
+    rtt_s:pair?.currentRoundTripTime??0,frames_per_second:inbound.framesPerSecond??0,
+    frames_dropped:inbound.framesDropped??0,freeze_count:inbound.freezeCount??0,
+    quality_limitation_reason:'',candidate_type:candidateType,notes:'real getStats loopback'};
+  records.push(rec);
+  log(`${second}s bitrate=${bitrate} rtt=${rec.rtt_s} jitter=${rec.jitter_s} lost=${rec.packets_lost} fps=${rec.frames_per_second}`);
+  if(second>=30) stop();
+}
+function stop() {
+  clearInterval(timer);
+  document.getElementById('start').disabled=false;
+  document.getElementById('stop').disabled=true;
+  const cols=Object.keys(records[0]||{timestamp:''});
+  const csv=[cols.join(','),...records.map(r=>cols.map(c=>r[c]).join(','))].join('\n');
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));
+  a.download='rtcstats.csv'; a.click(); URL.revokeObjectURL(a.href);
+  log('CSV diekspor: '+records.length+' baris');
+  if(pc1) pc1.close(); if(pc2) pc2.close();
+}
+document.getElementById('start').onclick=start;
+document.getElementById('stop').onclick=stop;
+</script></body></html>

@@ -1,0 +1,1 @@
+timestamp,peer_id,direction,kind,bitrate_bps,packets_lost,jitter_s,rtt_s,frames_per_second,frames_dropped,freeze_count,quality_limitation_reason,candidate_type,notes

@@ -1,0 +1,16 @@
+ALL_30S
+  n=30 bitrate_mean_bps=319649.1 bitrate_min=6110 bitrate_max=798074
+  fps_mean=15.67 fps_min=1 fps_max=31
+  jitter_mean_ms=1.033 rtt_mean_ms=1.000
+  packets_lost_last=0 frames_dropped_last=0 freeze_count_last=13
+ACTIVE_FIRST_13S
+  n=13 bitrate_mean_bps=585479.2 bitrate_min=443032 bitrate_max=798074
+  fps_mean=29.85 fps_min=29 fps_max=31
+  jitter_mean_ms=0.692 rtt_mean_ms=1.000
+  packets_lost_last=0 frames_dropped_last=0 freeze_count_last=0
+THROTTLED_LAST_17S
+  n=17 bitrate_mean_bps=132004.4 bitrate_min=6110 bitrate_max=553608
+  fps_mean=4.82 fps_min=1 fps_max=31
+  jitter_mean_ms=1.294 rtt_mean_ms=1.000
+  packets_lost_last=0 frames_dropped_last=0 freeze_count_last=13
+candidate_types= ['host']

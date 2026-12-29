@@ -1,0 +1,5 @@
+bitrate_bps {'n': 30, 'mean': 308994.1666666667, 'min': 0.0, 'max': 798074.0}
+packets_lost {'n': 30, 'mean': 0.0, 'min': 0.0, 'max': 0.0}
+jitter_s {'n': 30, 'mean': 0.0010333333333333334, 'min': 0.0, 'max': 0.002}
+rtt_s {'n': 30, 'mean': 0.001, 'min': 0.001, 'max': 0.001}
+frames_per_second {'n': 30, 'mean': 15.666666666666666, 'min': 1.0, 'max': 31.0}
