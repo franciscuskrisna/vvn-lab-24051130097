@@ -1,0 +1,29 @@
+name: jobsheet-15
+services:
+  signaling:
+    build:
+      context: /home/krisna/vvn-lab-24051130097/jobsheet-15/app
+      dockerfile: Dockerfile
+    environment:
+      PORT: "8080"
+    healthcheck:
+      test:
+        - CMD
+        - wget
+        - -qO-
+        - http://127.0.0.1:8080/healthz
+      timeout: 3s
+      interval: 5s
+      retries: 3
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        host_ip: 127.0.0.1
+        target: 8080
+        published: "8080"
+        protocol: tcp
+    restart: unless-stopped
+networks:
+  default:
+    name: jobsheet-15_default

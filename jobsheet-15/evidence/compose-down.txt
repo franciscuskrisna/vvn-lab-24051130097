@@ -1,0 +1,6 @@
+ Container jobsheet-15-signaling-1  Stopping
+ Container jobsheet-15-signaling-1  Stopped
+ Container jobsheet-15-signaling-1  Removing
+ Container jobsheet-15-signaling-1  Removed
+ Network jobsheet-15_default  Removing
+ Network jobsheet-15_default  Removed

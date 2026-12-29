@@ -1,0 +1,12 @@
+ Container jobsheet-15-signaling-1  Restarting
+ Container jobsheet-15-signaling-1  Started
+======================================================================
+  SIMULASI KEGAGALAN LAYANAN & UJI OBSERVABILITAS SRE (JOBSHEET 15)
+======================================================================
+Target Healthcheck: http://localhost:8080/healthz
+
+[V] Status Awal: LAYANAN SEHAT (200 OK)
+
+[*] Menyuntikkan kegagalan (Fault Injection): Me-restart container...
+[*] Memantau waktu deteksi & pemulihan (Mean Time to Recovery - MTTR)...
+[V] Layanan berhasil pulih kembali! (MTTR: 1.87 detik)

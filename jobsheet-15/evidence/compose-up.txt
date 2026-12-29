@@ -1,0 +1,100 @@
+time="2026-12-29T15:55:09+07:00" level=warning msg="Docker Compose is configured to build using Bake, but buildx isn't installed"
+#0 building with "default" instance using docker driver
+
+#1 [signaling internal] load build definition from Dockerfile
+#1 transferring dockerfile: 301B done
+#1 DONE 0.1s
+
+#2 [signaling internal] load metadata for docker.io/library/node:lts-alpine
+#2 DONE 3.5s
+
+#3 [signaling internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.1s
+
+#4 [signaling internal] load build context
+#4 transferring context: 1.22kB done
+#4 DONE 0.1s
+
+#5 [signaling 1/5] FROM docker.io/library/node:lts-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33
+#5 resolve docker.io/library/node:lts-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33 0.1s done
+#5 DONE 0.2s
+
+#5 [signaling 1/5] FROM docker.io/library/node:lts-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33
+#5 sha256:55b6383cd133ac27bc957b59c8157d5eba3e78cabc7153a759408e826898e198 0B / 442B 0.2s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 0B / 59.36MB 0.2s
+#5 sha256:da0a1c98e295b19bf90c5840431e659b00b7b814a34fb0f154b38040131cf2a1 0B / 3.87MB 0.2s
+#5 sha256:55b6383cd133ac27bc957b59c8157d5eba3e78cabc7153a759408e826898e198 442B / 442B 0.3s done
+#5 sha256:da0a1c98e295b19bf90c5840431e659b00b7b814a34fb0f154b38040131cf2a1 1.05MB / 3.87MB 2.4s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 3.15MB / 59.36MB 3.0s
+#5 sha256:da0a1c98e295b19bf90c5840431e659b00b7b814a34fb0f154b38040131cf2a1 2.10MB / 3.87MB 3.5s
+#5 sha256:da0a1c98e295b19bf90c5840431e659b00b7b814a34fb0f154b38040131cf2a1 3.15MB / 3.87MB 4.7s
+#5 sha256:da0a1c98e295b19bf90c5840431e659b00b7b814a34fb0f154b38040131cf2a1 3.87MB / 3.87MB 5.2s done
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 6.29MB / 59.36MB 5.4s
+#5 extracting sha256:da0a1c98e295b19bf90c5840431e659b00b7b814a34fb0f154b38040131cf2a1
+#5 extracting sha256:da0a1c98e295b19bf90c5840431e659b00b7b814a34fb0f154b38040131cf2a1 0.3s done
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 9.44MB / 59.36MB 7.4s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 12.58MB / 59.36MB 9.2s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 15.73MB / 59.36MB 11.4s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 18.87MB / 59.36MB 13.4s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 22.02MB / 59.36MB 14.9s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 25.17MB / 59.36MB 16.2s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 28.31MB / 59.36MB 16.6s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 31.46MB / 59.36MB 18.1s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 34.60MB / 59.36MB 19.6s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 37.75MB / 59.36MB 21.3s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 40.89MB / 59.36MB 24.3s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 42.99MB / 59.36MB 29.4s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 44.04MB / 59.36MB 34.5s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 45.09MB / 59.36MB 39.6s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 45.09MB / 59.36MB 44.7s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 47.19MB / 59.36MB 49.8s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 49.28MB / 59.36MB 54.9s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 52.43MB / 59.36MB 59.0s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 55.57MB / 59.36MB 62.6s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 58.72MB / 59.36MB 64.8s
+#5 sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 59.36MB / 59.36MB 65.1s done
+#5 extracting sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e
+#5 extracting sha256:6552301a1cc5670f013ee7c1c3e6bdf50028b36ba3f169ab25fc9e909583855e 2.4s done
+#5 extracting sha256:55b6383cd133ac27bc957b59c8157d5eba3e78cabc7153a759408e826898e198
+#5 extracting sha256:55b6383cd133ac27bc957b59c8157d5eba3e78cabc7153a759408e826898e198 0.0s done
+#5 DONE 67.8s
+
+#6 [signaling 2/5] WORKDIR /app
+#6 DONE 0.2s
+
+#7 [signaling 3/5] COPY package*.json ./
+#7 DONE 0.1s
+
+#8 [signaling 4/5] RUN npm ci --omit=dev
+#8 1.335 
+#8 1.335 up to date, audited 1 package in 658ms
+#8 1.338 
+#8 1.338 found 0 vulnerabilities
+#8 DONE 6.4s
+
+#9 [signaling 5/5] COPY server.js ./
+#9 DONE 0.1s
+
+#10 [signaling] exporting to image
+#10 exporting layers
+#10 exporting layers 0.4s done
+#10 exporting manifest sha256:8e93fea5500686ab71866e72c3c8f47eb6b21a63af1b57da081496fdf8646962 0.0s done
+#10 exporting config sha256:498755d23614f2fa9f7805973e8f876330ddc7ddb0308ccacb1968e9fae8944d 0.0s done
+#10 exporting attestation manifest sha256:6f6935751fdda95fbdd14d87ccbaa3754343639a62d31c66854877cb9cc9fcdd 0.1s done
+#10 exporting manifest list sha256:33fffea4228f53e306cd18165e8bea2f4ac309a6056c2e692188034209958224
+#10 exporting manifest list sha256:33fffea4228f53e306cd18165e8bea2f4ac309a6056c2e692188034209958224 0.0s done
+#10 naming to docker.io/library/jobsheet-15-signaling:latest done
+#10 unpacking to docker.io/library/jobsheet-15-signaling:latest
+#10 unpacking to docker.io/library/jobsheet-15-signaling:latest 0.3s done
+#10 DONE 0.9s
+
+#11 [signaling] resolving provenance for metadata file
+#11 DONE 0.0s
+ signaling  Built
+ Network jobsheet-15_default  Creating
+ Network jobsheet-15_default  Created
+ Container jobsheet-15-signaling-1  Creating
+ Container jobsheet-15-signaling-1  Created
+ Container jobsheet-15-signaling-1  Starting
+ Container jobsheet-15-signaling-1  Started

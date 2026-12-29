@@ -1,0 +1,1 @@
+user=node image=jobsheet-15-signaling health=healthy restart=unless-stopped
