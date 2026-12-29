@@ -1,0 +1,73 @@
+=== sample 1 2026-12-29T15:44:34+07:00 ===
+#EXTM3U
+#EXT-X-VERSION:6
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:16
+#EXT-X-INDEPENDENT-SEGMENTS
+#EXTINF:2.000000,
+live16.ts
+#EXTINF:2.000000,
+live17.ts
+#EXTINF:2.000000,
+live18.ts
+#EXTINF:2.000000,
+live19.ts
+#EXTINF:2.000000,
+live20.ts
+#EXTINF:2.000000,
+live21.ts
+=== sample 2 2026-12-29T15:44:40+07:00 ===
+#EXTM3U
+#EXT-X-VERSION:6
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:19
+#EXT-X-INDEPENDENT-SEGMENTS
+#EXTINF:2.000000,
+live19.ts
+#EXTINF:2.000000,
+live20.ts
+#EXTINF:2.000000,
+live21.ts
+#EXTINF:2.000000,
+live22.ts
+#EXTINF:2.000000,
+live23.ts
+#EXTINF:2.000000,
+live24.ts
+--- segment probe ---
+latest=live24.ts
+codec_name=h264
+codec_type=video
+width=1280
+height=720
+r_frame_rate=30/1
+codec_name=aac
+codec_type=audio
+sample_rate=44100
+channels=1
+r_frame_rate=0/0
+codec_name=h264
+codec_type=video
+width=1280
+height=720
+r_frame_rate=30/1
+codec_name=aac
+codec_type=audio
+sample_rate=44100
+channels=1
+r_frame_rate=0/0
+duration=2.000000
+size=152280
+bit_rate=609120
+--- curl timing ---
+playlist code=200 time_total=0.001420s size=270B
+segment code=200 time_total=0.001910s size=152280B
+total 1.1M
+-rw-r--r-- 1 krisna krisna  270 Dec 29 15:44 live.m3u8
+-rw-r--r-- 1 krisna krisna 150K Dec 29 15:44 live18.ts
+-rw-r--r-- 1 krisna krisna 148K Dec 29 15:44 live19.ts
+-rw-r--r-- 1 krisna krisna 159K Dec 29 15:44 live20.ts
+-rw-r--r-- 1 krisna krisna 153K Dec 29 15:44 live21.ts
+-rw-r--r-- 1 krisna krisna 151K Dec 29 15:44 live22.ts
+-rw-r--r-- 1 krisna krisna 149K Dec 29 15:44 live23.ts
+-rw-r--r-- 1 krisna krisna 149K Dec 29 15:44 live24.ts
