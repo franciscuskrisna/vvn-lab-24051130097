@@ -1,0 +1,14 @@
+# Checklist Hardening Jobsheet 14
+- [x] Private key lab dibuat dengan izin 600 dan tidak masuk Git.
+- [x] Sertifikat publik lab memiliki SAN vvn.lab.local, localhost, dan 127.0.0.1.
+- [x] HTTPS lokal memakai TLS 1.3 dan menolak plain HTTP pada port yang sama.
+- [ ] Sertifikat self-signed diganti CA tepercaya sebelum layanan dipakai di luar lab.
+- [ ] SIP plaintext UDP 5060 yang masih listening ditutup atau dimigrasi ke SIP TLS 5061.
+- [ ] STUN/TURN 3478 dibatasi firewall dan credential TURN dibuat terbatas waktu.
+- [ ] TURNS 5349 diaktifkan bila TURN harus melewati firewall perusahaan.
+- [x] Janus HTTP 8088 dan HTTPS 8089 tidak listening saat audit.
+- [ ] Endpoint dan room produksi memakai autentikasi serta otorisasi.
+- [ ] Rekaman memakai persetujuan, retensi terbatas, dan kontrol akses.
+- [ ] Log tidak menyimpan token, password, private key, atau media mentah.
+- [ ] Dependensi dan image dipindai serta diperbarui berkala.
+- [ ] Prosedur rotasi dan revoke credential diuji.

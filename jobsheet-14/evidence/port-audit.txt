@@ -1,0 +1,24 @@
+======================================================================
+  AUDIT POSTUR KEAMANAN SISTEM VOICE & VIDEO NETWORK: 127.0.0.1
+  Jobsheet 14 - STRIDE Threat Assessment & Port Exposure
+======================================================================
+
+[1] Pindaian Port & Protokol:
+  [!] Port  5060/UDP (Plaintext SIP Signaling       ) : TERBUKA (OPEN)
+      Dampak: RISIKO TINGGI: Kredensial & metadata panggilan rentan disadap
+  [*] Port  5061/TCP (SIP over TLS (SIPS)           ) : TERTUTUP (CLOSED)
+  [*] Port  8080/TCP (HTTP / Plaintext WebSocket    ) : TERTUTUP (CLOSED)
+  [*] Port  8443/TCP (HTTPS / Secure WebSocket (WSS)) : TERBUKA (OPEN)
+      Dampak: AMAN: Diperlukan untuk WebRTC API
+  [*] Port  3478/UDP (STUN / TURN (Cleartext)       ) : TERBUKA (OPEN)
+      Dampak: STANDAR: Resolusi alamat NAT
+  [*] Port  5349/TCP (TURNS (TURN over TLS)         ) : TERTUTUP (CLOSED)
+  [*] Port  8088/TCP (Janus SFU HTTP REST API       ) : TERTUTUP (CLOSED)
+  [*] Port  8089/TCP (Janus SFU HTTPS REST API      ) : TERTUTUP (CLOSED)
+
+======================================================================
+Rekomendasi Hardening:
+1. Selalu gunakan SIP TLS (5061) dan SRTP untuk melindungi percakapan dari penyadapan (Eavesdropping).
+2. Terapkan HTTPS / WSS wajib untuk seluruh aplikasi WebRTC client.
+3. Ganti seluruh default credential (misal: password Asterisk dan secret TURN).
+======================================================================

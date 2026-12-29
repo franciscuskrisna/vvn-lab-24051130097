@@ -1,0 +1,9 @@
+--- HTTPS request, self-signed lab cert ---
+HTTPS code=200 tls=18
+--- TLS handshake ---
+subject=CN = vvn.lab.local
+issuer=CN = vvn.lab.local
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Verify return code: 18 (self-signed certificate)
+--- plain HTTP to TLS port should fail ---
+plain HTTP code=000

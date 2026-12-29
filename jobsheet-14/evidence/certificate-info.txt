@@ -1,0 +1,11 @@
+subject=CN = vvn.lab.local
+issuer=CN = vvn.lab.local
+notBefore=Dec 29 08:53:57 2026 GMT
+notAfter=Jan 28 08:53:57 2027 GMT
+sha256 Fingerprint=F3:B6:78:78:75:75:02:E6:EB:1A:52:16:FB:0E:A0:66:46:49:28:C8:EA:A6:C7:D1:26:36:C8:6A:FA:76:54:DB
+subject=CN = vvn.lab.local
+issuer=CN = vvn.lab.local
+notBefore=Dec 29 08:53:57 2026 GMT
+notAfter=Jan 28 08:53:57 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:vvn.lab.local, DNS:localhost, IP Address:127.0.0.1
