@@ -1,0 +1,10 @@
+*.mp4
+*.wav
+*.ogg
+*.m4a
+*.mp3
+captures/*.pcap
+captures/*.pcapng
+jobsheet-01-kit/
+starter-kits/
+starterkit.zip

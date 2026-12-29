@@ -1,0 +1,27 @@
+======================================================================
+  UJI METRIK JARINGAN REAL-TIME (RTT, PACKET LOSS, JITTER ESTIMATION)
+  Jobsheet 01 - Praktikum Voice and Video Network 2026
+======================================================================
+Standar Ambang Batas ITU-T G.114 untuk Voice/Video Interaktif:
+  - One-way Latency : < 150 ms (RTT < 300 ms)
+  - Jitter          : < 30 ms
+  - Packet Loss     : < 1%
+
+[*] Menguji Gateway / Local DNS (1.1.1.1) - 10 paket ICMP...
+    Paket Diterima : 10/10 (Loss: 0.0%)
+    RTT Min/Avg/Max: 29.20 / 33.53 / 48.00 ms
+    Jitter (Stdev) : 5.67 ms
+    Evaluasi Kualitas RTC: SANGAT BAIK (Ideal untuk VoIP & WebRTC)
+
+[*] Menguji Public DNS (Google) (8.8.8.8) - 10 paket ICMP...
+    Paket Diterima : 10/10 (Loss: 0.0%)
+    RTT Min/Avg/Max: 29.30 / 41.29 / 134.00 ms
+    Jitter (Stdev) : 32.60 ms
+    Evaluasi Kualitas RTC: CUKUP (Dapat digunakan dengan adaptasi jitter buffer)
+
+[*] Menguji LMS BeSmart UNY (besmart.uny.ac.id) - 10 paket ICMP...
+    Paket Diterima : 0/10 (Loss: 100.0%)
+    RTT Min/Avg/Max: 0.00 / 0.00 / 0.00 ms
+    Jitter (Stdev) : 0.00 ms
+    Evaluasi Kualitas RTC: BURUK (Akan terjadi lag atau audio pecah)
+
