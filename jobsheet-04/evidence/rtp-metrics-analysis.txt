@@ -1,0 +1,10 @@
+======================================================================
+  ANALISIS ALIRAN PAKET RTP (RFC 3550): rtp_packets.tsv
+======================================================================
+Total Paket RTP Diterima : 118 paket
+Rentang Sequence Number  : 3160 s.d. 3277 (Ekspektasi: 118)
+Paket Hilang (Loss)      : 0 paket (0.00%)
+Aliran SSRC Terdeteksi   : 0x8e406a08
+Estimasi Jitter RFC 3550 : 0.126 ms
+
+Evaluasi Kualitas: PRIMA (Memenuhi standar VoIP ITU-T G.114)

@@ -1,0 +1,35 @@
+SDP:
+v=0
+o=- 0 0 IN IP4 127.0.0.1
+s=No Name
+c=IN IP4 127.0.0.1
+t=0 0
+a=tool:libavformat 60.16.100
+m=audio 5004 RTP/AVP 0
+b=AS:64
+
+======================================================================
+  SIMULATOR ALIRAN STREAMING RTP / UDP (RFC 3550 & RFC 3551)
+  Jobsheet 04: Analisis SDP, RTP, RTCP, dan Aliran Paket
+======================================================================
+Target Pengiriman : rtp://127.0.0.1:5004
+Payload Type      : PCMU (G.711 mu-law, PT 0, 8000 Hz)
+Durasi Aliran     : 15 detik
+
+[*] Buka Wireshark sekarang dan pasang filter: 'rtp || sdp'
+    Interface: Loopback (lo0 / lo / npcap loopback)
+
+--- Deskripsi Sesi SDP (rtp_session.sdp) ---
+v=0
+o=- 1600000000 1 IN IP4 127.0.0.1
+s=VVN 2026 Lab Session
+c=IN IP4 127.0.0.1
+t=0 0
+m=audio 5004 RTP/AVP 0
+a=rtpmap:0 PCMU/8000
+
+--------------------------------------------
+[*] Memulai pengiriman paket RTP ke 127.0.0.1:5004...
+
+[V] Pengiriman 15 detik paket RTP selesai.
+    Simpan hasil tangkapan Wireshark sebagai 'capture_rtp.pcapng'.

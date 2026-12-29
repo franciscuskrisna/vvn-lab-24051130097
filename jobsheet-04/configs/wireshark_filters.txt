@@ -1,0 +1,21 @@
+# Filter dasar
+sip
+sdp
+rtp
+rtcp
+stun
+turnchannel
+udp.port == 3478
+
+# SIP tertentu
+sip.Method == "INVITE"
+sip.Status-Code >= 400
+sip.Call-ID == "<CALL_ID>"
+
+# RTP tertentu
+rtp.ssrc == 0x<SSRC_HEX>
+rtp.seq
+rtp.p_type
+
+# WebRTC
+stun || dtls || rtp || rtcp
