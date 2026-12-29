@@ -1,0 +1,27 @@
+======================================================================
+  PENGUKURAN METRIK OBJEKTIF VIDEO (PSNR & SSIM)
+======================================================================
+Referensi: /home/krisna/vvn-lab-24051130097/jobsheet-03-kit/media/reference_720p30.mp4
+
+[*] Mengukur kualitas h264_cbr_1000k.mp4 terhadap acuan...
+    PSNR: 37.985592 dB | SSIM: 0.982907
+
+[*] Mengukur kualitas h264_crf18_high.mp4 terhadap acuan...
+    PSNR: 49.629404 dB | SSIM: 0.998389
+
+[*] Mengukur kualitas h264_crf23_standard.mp4 terhadap acuan...
+    PSNR: 44.518100 dB | SSIM: 0.995596
+
+[*] Mengukur kualitas h264_crf28_web.mp4 terhadap acuan...
+    PSNR: 39.786507 dB | SSIM: 0.987246
+
+[*] Mengukur kualitas h264_crf35_lowbw.mp4 terhadap acuan...
+    PSNR: 36.234031 dB | SSIM: 0.976367
+
+[*] Mengukur kualitas hevc_crf28.mp4 terhadap acuan...
+    PSNR: 41.138301 dB | SSIM: 0.991508
+
+[*] Mengukur kualitas vp9_crf32.webm terhadap acuan...
+    PSNR: 28.259647 dB | SSIM: 0.977317
+
+[V] Laporan PSNR/SSIM tersimpan di: /home/krisna/vvn-lab-24051130097/jobsheet-03-kit/output/psnr_ssim_report.md

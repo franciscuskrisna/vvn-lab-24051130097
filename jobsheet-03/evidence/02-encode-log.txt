@@ -1,0 +1,30 @@
+======================================================================
+  EKSPERIMEN CODEC VIDEO, RATE CONTROL & KOMPLEKSITAS (JOBSHEET 03)
+======================================================================
+Video Input : /home/krisna/vvn-lab-24051130097/jobsheet-03-kit/media/reference_720p30.mp4
+
+[*] Encoding: h264_crf18_high.mp4 (H.264 - CRF 18)...
+    [OK] Selesai: 5810.8 KB dalam 1.98 detik.
+
+[*] Encoding: h264_crf23_standard.mp4 (H.264 - CRF 23 (Default))...
+    [OK] Selesai: 3746.9 KB dalam 1.59 detik.
+
+[*] Encoding: h264_crf28_web.mp4 (H.264 - CRF 28)...
+    [OK] Selesai: 1825.3 KB dalam 1.54 detik.
+
+[*] Encoding: h264_crf35_lowbw.mp4 (H.264 - CRF 35 (Low-BW))...
+    [OK] Selesai: 846.5 KB dalam 1.54 detik.
+
+[*] Encoding: h264_cbr_1000k.mp4 (H.264 - CBR 1000k)...
+    [OK] Selesai: 1236.1 KB dalam 1.72 detik.
+
+[*] Encoding: hevc_crf28.mp4 (HEVC/H.265 - CRF 28)...
+    [OK] Selesai: 2447.7 KB dalam 4.31 detik.
+
+[*] Encoding: vp9_crf32.webm (VP9 - CRF 32)...
+    [OK] Selesai: 3966.6 KB dalam 34.43 detik.
+
+[*] Encoding: av1_crf35.mkv (AV1 - CRF 35)...
+    [OK] Selesai: 3218.2 KB dalam 5.03 detik.
+
+[V] Hasil ringkasan tersimpan di: /home/krisna/vvn-lab-24051130097/jobsheet-03-kit/output/video_summary.md

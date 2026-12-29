@@ -1,0 +1,3 @@
+=== MEMBUAT VIDEO ACUAN UJI SINTETIS (JOBSHEET 03) ===
+Output: /home/krisna/vvn-lab-24051130097/jobsheet-03-kit/media/reference_720p30.mp4
+[V] Video acuan berhasil dibuat (7.32 MB, 720p 30fps).
