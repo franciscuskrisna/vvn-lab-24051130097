@@ -1,0 +1,36 @@
+--- git log ---
+4a6e57d feat: complete Jobsheet 15 container deployment and fault recovery
+38bfed1 feat: complete Jobsheet 14 VVN security audit and HTTPS hardening
+5a0e504 feat: complete Jobsheet 13 real RTCStats QoE observability
+84c9c09 feat: complete Jobsheet 12 QoS tc-netem impairment measurement
+fd648ef feat: complete Jobsheet 11 HLS live streaming and latency measurement
+7f56f1e feat: complete Jobsheet 10 recording and media processing (remux, transcode, compose, checksum, failure test)
+e592cfb Jobsheet 09: Janus VideoRoom SFU multiparty, pengukuran, feature/failure test, cleanup
+b4238f5 feat: complete Jobsheet 08 UTS Praktik - integration of RTP/PJSIP/WebRTC-ICE evidence (100% validator pass)
+bfe8a2d feat: complete Jobsheet 07 ICE/STUN/TURN analysis (SRFLX via public STUN confirmed, RELAY blocked by WSL2 UDP forwarding limitation)
+86206f9 feat: complete Jobsheet 06 WebRTC P2P media and screen share verification
+95ee3f0 feat: complete Jobsheet 05 Asterisk PJSIP registration and echo test
+848d6e1 feat: complete Jobsheet 04 SDP/RTP/RTCP packet analysis (loopback capture, jitter/loss metrics)
+6f761e0 feat: complete Jobsheet 03 video codec experiments (H.264/HEVC/VP9/AV1, rate control, PSNR/SSIM)
+dca9dfd feat: complete Jobsheet 02 audio codec experiments (18 profiles, metadata, spectrograms, listening test)
+97ddf5f docs: add observation sheet, analysis answers, and reflection for Jobsheet 01
+a353d1c chore: initialize VVN laboratory notebook (Jobsheet 01)
+--- jobsheet folders ---
+jobsheet-01
+jobsheet-02
+jobsheet-03
+jobsheet-04
+jobsheet-05
+jobsheet-06
+jobsheet-07
+jobsheet-08
+jobsheet-09
+jobsheet-10
+jobsheet-11
+jobsheet-12
+jobsheet-13
+jobsheet-14
+jobsheet-15
+jobsheet-16
+--- total commits before jobsheet 16 commit ---
+16

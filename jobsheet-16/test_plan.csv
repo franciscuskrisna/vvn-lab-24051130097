@@ -1,0 +1,11 @@
+id,requirement,precondition,steps,expected_result,metric,threshold,evidence,status
+F01,Audio-video multiparty,Janus dan demo lokal berjalan,Join 3 peserta dan publish video,Tiga video tampil dan forwarding SFU terukur,TX 3 publisher,Terukur dan lebih besar dari RX,jobsheet-09/evidence,pass-lab
+F02,Recording dan compose,Sample media tersedia,Jalankan remux transcode dan compose,Output valid dan checksum cocok,Decode validation,Semua output lolos,jobsheet-10/evidence,pass-lab
+F03,HLS live streaming,Encoder dan HTTP server berjalan,Ambil playlist dua kali dan buka player,Media sequence naik dan player memutar,Live latency,Terukur pada player,jobsheet-11/evidence,pass-lab
+N01,NAT traversal,STUN/TURN lab tersedia,Periksa candidate dan socket TURN,STUN/TURN listening dan candidate terbentuk,Candidate type,Terdokumentasi,jobsheet-07 dan jobsheet-14/evidence,pass-lab
+Q01,QoS under impairment,Interface lo tersedia,Injeksi delay jitter loss dengan netem,RTT dan loss berubah sesuai skenario,RTT rata-rata delay, Sekitar 200 ms untuk delay 100 ms dua arah,jobsheet-12/evidence,pass-lab
+Q02,QoE RTCStats,Collector browser berjalan,Sampling getStats 30 detik,Freeze terdeteksi walau RTT dan loss baik,Freeze count,Naik saat throttling,jobsheet-13/evidence,pass-lab
+S01,Secure signaling,Cert lab tersedia,Jalankan HTTPS dan audit port,TLS 1.3 aktif dan plain HTTP gagal,Verify code,Self-signed teridentifikasi,jobsheet-14/evidence,partial
+S02,Port hardening,Audit socket selesai,Periksa SIP dan TURN listening,Temuan plaintext terdokumentasi,Port terbuka,Hanya yang diperlukan,jobsheet-14/report/analisis.md,partial
+R01,Recovery from service failure,Container signaling healthy,Restart container dan polling healthz,Layanan kembali 200,MTTR satu kejadian,Di bawah 30 detik,jobsheet-15/evidence,pass-lab
+D01,Dokumentasi proyek akhir,Proposal runbook test plan tersedia,Jalankan validator,Semua dokumen lengkap,Validator result,Semua lengkap,jobsheet-16/evidence/validator-output.txt,pass-lab
