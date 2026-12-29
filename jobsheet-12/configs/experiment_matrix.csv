@@ -1,0 +1,5 @@
+scenario,delay_ms,jitter_ms,loss_percent,rate_mbit,duration_s,notes
+baseline,0,0,0,,60,
+delay,100,20,0,,60,
+loss,0,0,5,,60,
+mixed,120,30,3,1.5,60,
