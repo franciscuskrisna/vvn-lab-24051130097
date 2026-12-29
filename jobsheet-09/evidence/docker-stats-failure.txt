@@ -1,0 +1,2 @@
+CONTAINER ID   NAME                      CPU %     MEM USAGE / LIMIT     MEM %     NET I/O   BLOCK I/O     PIDS
+7c7deb35bcd1   jobsheet-09-kit-janus-1   6.03%     9.332MiB / 7.666GiB   0.12%     0B / 0B   22.4MB / 0B   32

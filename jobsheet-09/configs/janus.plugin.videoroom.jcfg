@@ -1,0 +1,11 @@
+general: {
+    # admin_key membatasi siapa yang boleh membuat/menghapus room lewat API.
+    # Wajib diganti sebelum dipakai di luar mesin lab yang terisolasi.
+    admin_key = "CHANGE_ME"
+}
+
+# Room TIDAK didefinisikan statis di sini secara sengaja. Ikuti alur
+# jobsheet 09: buat room secara dinamis lewat REST API memakai payload
+# 09-sfu/room-create.json (room 1234, publishers 6, audiocodec opus,
+# videocodec vp8/h264) agar mahasiswa terbiasa dengan siklus create/destroy
+# room per sesi praktikum, bukan room permanen yang tertinggal di server.

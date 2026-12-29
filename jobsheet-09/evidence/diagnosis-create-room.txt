@@ -1,0 +1,22 @@
+=== Diagnosis: create_videoroom.py starter kit gagal diam-diam ===
+
+1. Script awal "terlihat" sukses (print statement tanpa validasi), padahal
+   session_id dan handle_id = None (api_secret belum disertakan di payload).
+
+2. Setelah apisecret ditambahkan (perbaikan 1), script "sukses" lagi, tapi
+   room 1234 TIDAK muncul di hasil "list" -- gagal diam-diam untuk kedua kalinya.
+
+3. Debug manual via curl (raw response) mengungkap akar masalah sebenarnya:
+   error_code 429 "Missing mandatory element (admin_key)". Field admin_key
+   adalah validasi di LEVEL PLUGIN VideoRoom (beda layer dari apisecret yang
+   levelnya transport HTTP Janus Core) -- wajib disertakan karena kita set
+   admin_key di janus.plugin.videoroom.jcfg.
+
+4. Setelah admin_key disertakan di body create: videoroom=created, dan
+   terverifikasi via list (num_participants=0). Room 1234 valid.
+
+Pelajaran: dua lapis autentikasi berbeda (apisecret Janus Core vs admin_key
+plugin VideoRoom) harus dua-duanya dipenuhi; respons "janus":"success" di
+level transport TIDAK menjamin operasi plugin-nya sendiri berhasil -- selalu
+periksa isi plugindata.data untuk error_code, jangan percaya status sukses
+transport saja.

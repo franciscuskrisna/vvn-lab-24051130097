@@ -1,0 +1,19 @@
+general: {
+    admin_secret = "CHANGE_ME"
+    # api_secret dinonaktifkan untuk demo client HTML lab lokal (lihat README untuk alasan)
+    debug_level = 4
+}
+
+media: {
+    # Rentang RTP dipersempit untuk kebutuhan lab (bandingkan dengan
+    # rtp.conf.example Asterisk 10000-10100 dan turnserver.conf coturn
+    # 49160-49200). Buka rentang ini pada firewall laboratorium.
+    rtp_port_range = "20000-20199"
+}
+
+nat: {
+    stun_server = "stun.l.google.com"
+    stun_port = 3478
+    # Isi dengan IP publik/lab server bila Janus berada di belakang NAT.
+    nat_1_1_mapping = "127.0.0.1"
+}

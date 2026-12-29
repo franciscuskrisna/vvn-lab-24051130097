@@ -1,0 +1,13 @@
+{
+  "janus": "success",
+  "session_id": 3218997395884874,
+  "transaction": "cleanup-list",
+  "sender": 6412236199904215,
+  "plugindata": {
+    "plugin": "janus.plugin.videoroom",
+    "data": {
+      "videoroom": "success",
+      "list": []
+    }
+  }
+}

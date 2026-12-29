@@ -1,0 +1,14 @@
+services:
+  janus:
+    image: canyan/janus-gateway:0.10.7
+    network_mode: host
+    restart: unless-stopped
+    volumes:
+      - ./janus.jcfg:/usr/local/etc/janus/janus.jcfg:ro
+      - ./janus.plugin.videoroom.jcfg:/usr/local/etc/janus/janus.plugin.videoroom.jcfg:ro
+# Catatan: Meetecho (proyek Janus resmi) tidak menerbitkan image Docker
+# resmi di Docker Hub. Image 'canyan/janus-gateway' di atas adalah image
+# komunitas yang paling banyak dipakai dan diberi tag versi; validasi dan
+# ganti tag sesuai kebijakan/keamanan laboratorium sebelum dipakai satu
+# semester penuh (lihat 00-common/check-env.sh dan Panduan Dosen bagian
+# Checklist Persiapan Semester).

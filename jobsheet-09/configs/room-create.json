@@ -1,0 +1,1 @@
+{"request":"create","room":1234,"description":"VVN Lab Room","publishers":6,"bitrate":1000000,"fir_freq":10,"audiocodec":"opus","videocodec":"vp8,h264","permanent":false}

@@ -1,0 +1,35 @@
+{
+    "janus": "success",
+    "session_id": 4263757013741249,
+    "transaction": "list3",
+    "sender": 4716410515793889,
+    "plugindata": {
+        "plugin": "janus.plugin.videoroom",
+        "data": {
+            "videoroom": "success",
+            "list": [
+                {
+                    "room": 1234,
+                    "description": "VVN Lab Room",
+                    "pin_required": false,
+                    "max_publishers": 6,
+                    "bitrate": 1000000,
+                    "fir_freq": 0,
+                    "require_pvtid": false,
+                    "require_e2ee": false,
+                    "notify_joining": false,
+                    "audiocodec": "opus",
+                    "videocodec": "vp8,h264",
+                    "record": false,
+                    "lock_record": false,
+                    "num_participants": 0,
+                    "audiolevel_ext": true,
+                    "audiolevel_event": false,
+                    "videoorient_ext": true,
+                    "playoutdelay_ext": true,
+                    "transport_wide_cc_ext": true
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,3 @@
+docker0: RX 0.000 Mbps, TX 0.000 Mbps
+eth0: RX 0.436 Mbps, TX 0.813 Mbps
+lo: RX 0.007 Mbps, TX 0.007 Mbps
