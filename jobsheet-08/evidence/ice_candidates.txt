@@ -1,0 +1,14 @@
+=== Test A: STUN publik (stun:stun.l.google.com:19302) ===
+3 ms   HOST   UDP   [mDNS-obfuscated].local   65051   2113937151
+144 ms SRFLX  UDP   182.8.249.203             5305    1677729535
+[SELESAI] Pengumpulan kandidat ICE tuntas (End-of-Candidates)
+
+=== Test B: STUN lokal (stun:localhost:3478) ===
+4 ms   HOST   UDP   [mDNS-obfuscated].local   63297   2113937151
+(tidak ada SRFLX -- wajar, STUN ke loopback diri sendiri tidak melalui NAT)
+
+=== Test C: TURN lokal (turn:localhost:3478, user vvnuser) ===
+3 ms   HOST   UDP   [mDNS-obfuscated].local   52895   2113937151
+(tidak ada RELAY -- dikonfirmasi oleh capture tshark "any" filter "udp port 3478"
+ selama test berjalan: 0 paket tertangkap sama sekali, membuktikan paket TURN dari
+ browser Windows tidak sampai ke Coturn di WSL2)
