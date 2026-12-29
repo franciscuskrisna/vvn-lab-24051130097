@@ -1,0 +1,2 @@
+output/session_720p.mp4: OK
+output/session_copy.mkv: OK

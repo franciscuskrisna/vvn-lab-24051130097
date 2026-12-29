@@ -1,0 +1,12 @@
+======================================================================
+  KOMPOSISI SERVER-SIDE RECORDING MULTI-STREAM (JOBSHEET 10)
+======================================================================
+Membuat rekaman komposit dua presenter secara berdampingan (Side-by-Side)
+lengkap dengan timestamp clock dan audio mixing terpadu.
+
+[V] Komposisi rekaman berhasil dibuat (2.16 MB):
+    /home/krisna/vvn-lab-24051130097/jobsheet-10-kit/output/conference_composed_split.mp4
+
+real	0m1.877s
+user	0m5.840s
+sys	0m1.807s

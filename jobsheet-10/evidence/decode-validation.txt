@@ -1,0 +1,3 @@
+DECODE_OK: output/session_copy.mkv
+DECODE_OK: output/session_720p.mp4
+DECODE_OK: output/conference_composed_split.mp4
